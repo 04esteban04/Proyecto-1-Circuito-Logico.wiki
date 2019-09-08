@@ -4,10 +4,10 @@ _El proyecto consiste en implementar una aplicación que permite la edición de 
 
 _Los componentes básicos ofrecidos por este sistema son:_
 
-AND
-NAND
-OR
-NOR
-NOT
-XOR
-XNOR
+* AND
+* NAND
+* OR
+* NOR
+* NOT
+* XOR
+* XNOR
