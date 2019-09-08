@@ -14,22 +14,22 @@
 
 # Features
 
-## Recuperación de datos de imágenes perdidas
+## Interacción con GUI
 
 1
 
-## Administración de imágenes
+## Manejo de componentes lógicos 
 
-2, 3
+2, 3, 4, 5
 
-## Base de datos de imágenes
+## Simulación del circuito
 
-4, 5, 6, 7, 8
+6, 7
 
-## Versionamiento
+## Guardado
 
-9
+8, 9 
 
-## GUI
+## Ejecución funcional
 
 10
