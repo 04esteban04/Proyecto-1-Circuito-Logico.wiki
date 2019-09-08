@@ -1,17 +1,16 @@
 
-***
 # Historias de usuario
 
-* Yo como cliente quiero que el sistema se recupere de algún fallo para no perder mis datos.
-* Yo como cliente quiero que las imágenes se agrupen por galerías para tener todo más ordenado.
-* Yo como cliente quiero poder agregar nuevas galerías para organizar mejor mis imágenes.
-* Yo como cliente quiero que mis imágenes tengan datos como: nombre, autor, año de creación, tamaño y descripción, para tener más conocimiento acerca de la misma.
-* Yo como cliente quiero poder agregar imágenes con sus datos correspondientes para tener respaldo de ellas.
-* Yo como cliente quiero poder ver mis imágenes junto con sus datos para apreciarlas.
-* Yo como cliente quiero poder eliminar datos junto con la imagen asociada por si lo deseo.
-* Yo como cliente quiero poder modificar los datos de una imagen para rectificar cualquier error al asignarlos.
-* Yo como cliente quiero tener la posibilidad de deshacer cambios que haya hecho por si me arrepiento.
-* Yo como cliente quiero poder interactuar con una interfaz de usuario para hacer mis transferencias con la base de datos más fácilmente.
+* Yo como cliente quiero poder interactuar con una interfaz de usuario para hacer un circuito lógico.
+* Yo como cliente quiero que la aplicación se ejecute sin generar algún fallo para no perder los datos creados.
+* Yo como cliente quiero que las imágenes de los conectores se agrupen en un costado de la ventana para tenerlas más ordenadas.
+* Yo como cliente quiero que se puedan arrastrar las imágenes de la paleta y colocarlas en la ventana.
+* Yo como cliente quiero poder conectar los componentes entre sí.
+* Yo como cliente quiero poder numerar las entradas y salidas de los componentes en la ventana.
+* Yo como cliente quiero poder simular el circuito creado.
+* Yo como cliente quiero poder visualizar la tabla de verdad generada a partir del circuito creado.
+* Yo como cliente quiero tener la posibilidad guardar el circuito creado.
+* Yo como cliente quiero poder visualizarlos los datos guardados en la paleta de componentes.
 
 # Features
 
@@ -34,6 +33,3 @@
 ## GUI
 
 10
-
-
-***
